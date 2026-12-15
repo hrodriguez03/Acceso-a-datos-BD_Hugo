@@ -26,6 +26,9 @@ public class clientes {
     @Column(name="apellido", length = 40)
     String apellido;
 
+    public clientes() {
+    }
+
     public clientes(String nombre, String apellido, String direccion) {
         this.nombre = nombre;
         this.apellido = apellido;
